@@ -1,5 +1,4 @@
 name: Run ML Pipeline
-
 on:
   push:
     branches: [ main ]
