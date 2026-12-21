@@ -1,9 +1,9 @@
-Age,Salary,Department,City,Target
-25,35000,IT,Hyderabad,0
-30,45000,HR,Chennai,1
-35,IT,Hyderabad,0
-40,60000,Finance,Bangalore,1
-,,HR,Chennai,1
-50,75000,IT,,0
-28,40000,,Hyderabad,1
+Age, Salary, Department, City, Target
+25, 35000, IT, Hyderabad, 0
+30, 45000, HR, Chennai, 1
+35, IT, Hyderabad, 0
+40, 60000, Finance, Bangalore, 1
+, , HR, Chennai, 1
+50, 75000, IT, , 0
+28, 40000, , Hyderabad, 1
 
